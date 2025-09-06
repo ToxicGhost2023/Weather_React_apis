@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  /* Neutral */
+  --neutral-900: #13002d;
+  --neutral-800: #3b324d;
+  --neutral-700: #44385a;
+  --neutral-600: #544769;
+  --neutral-300: #b4b6c0;
+  --neutral-200: #d6d6e0;
+  --neutral-0: #ffffff;
+
+  /* Orange */
+  --orange-500: #ff7f00;
+
+  /* Blue */
+  --blue-500: #4660e0;
+  --blue-700: #4431b0;
+}
+
+body {
+  background-color: var(--neutral-900);
+  max-width: 1000px;
+  overflow-x: hidden;
+  margin: auto;
+  padding: 0 10px;
+}
